@@ -2,16 +2,16 @@
   "schema_version": 1,
   "sources": {
     "__watch__au": {
-      "content_sha256": "d8efa059ebd428c4f522808d22a09899c30cc43adfdd13dde007832a690ce2da",
-      "fetched_at": "2026-12-06T10:40:54Z",
+      "content_sha256": "6c01c7dcf218bba29da59869a4e0779cb40dd8b01d92dc73212d85ede68d52f2",
+      "fetched_at": "2026-12-07T11:52:55Z",
       "note": "",
       "status": "done",
-      "text_chars": 97802,
+      "text_chars": 97719,
       "url": "https://www.au.bank.in/notice-board"
     },
     "__watch__axis": {
       "content_sha256": "4f878f50b1f648c299d2ae00afc912e56176fd86c64039cd9fbbe3fd5196b7d7",
-      "fetched_at": "2026-12-06T10:39:30Z",
+      "fetched_at": "2026-12-07T11:51:26Z",
       "note": "",
       "status": "done",
       "text_chars": 163278,
@@ -19,7 +19,7 @@
     },
     "__watch__hdfc": {
       "content_sha256": "c74f8ecd68cd63bc3bd98d9162aba757abe4ff4a0b716edea92fc147bbd3ebcd",
-      "fetched_at": "2026-12-06T10:39:31Z",
+      "fetched_at": "2026-12-07T11:51:27Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-06T10:41:10Z",
+      "fetched_at": "2026-12-07T11:53:10Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-06T10:40:08Z",
+      "fetched_at": "2026-12-07T11:52:16Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,23 +43,23 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-06T10:40:25Z",
+      "fetched_at": "2026-12-07T11:52:32Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
       "url": "https://www.idfcfirst.bank.in/credit-card/mitc"
     },
     "__watch__indusind": {
-      "content_sha256": "c666d01d66dd99c46453002ea27ce88893ddf4451f3c1da4b0eb6a66d2ce6362",
-      "fetched_at": "2026-12-06T10:40:44Z",
+      "content_sha256": "cd617c88f0b2345147a6d6fb65c54294f48277bcdfbec9305e6cd23ecfb086f3",
+      "fetched_at": "2026-12-07T11:52:46Z",
       "note": "",
       "status": "done",
-      "text_chars": 47367,
+      "text_chars": 61792,
       "url": "https://www.indusind.bank.in/in/personal/cards/credit-card.html"
     },
     "__watch__kotak": {
       "content_sha256": "11f24519e89528aab395484abde0c98d77117ad9b75d67fbe0704dcd39e02f2a",
-      "fetched_at": "2026-12-06T10:41:00Z",
+      "fetched_at": "2026-12-07T11:53:00Z",
       "note": "",
       "status": "done",
       "text_chars": 134489,
@@ -67,22 +67,23 @@
     },
     "__watch__rbl": {
       "content_sha256": "1433d96e8d890276907c7e24ce3a7acb3f6d49c99aa3809177f647f1d27ea8d1",
-      "fetched_at": "2026-12-06T10:41:08Z",
+      "fetched_at": "2026-12-07T11:53:07Z",
       "note": "",
       "status": "done",
       "text_chars": 108216,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
-      "content_sha256": null,
-      "fetched_at": "2026-12-06T10:40:04Z",
-      "note": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "status": "fetch_failed",
+      "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
+      "fetched_at": "2026-12-07T11:52:09Z",
+      "note": "",
+      "status": "done",
+      "text_chars": 136929,
       "url": "https://www.sbicard.com/en/customer-notices.page"
     },
     "__watch__yes": {
       "content_sha256": "52197399fc3af62193696acea2eb02ea48373e6341930f71e021111345fa7829",
-      "fetched_at": "2026-12-06T10:40:45Z",
+      "fetched_at": "2026-12-07T11:52:48Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
