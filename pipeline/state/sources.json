@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "6c01c7dcf218bba29da59869a4e0779cb40dd8b01d92dc73212d85ede68d52f2",
-      "fetched_at": "2026-12-07T11:52:55Z",
+      "fetched_at": "2026-12-08T13:33:59Z",
       "note": "",
       "status": "done",
       "text_chars": 97719,
@@ -11,15 +11,15 @@
     },
     "__watch__axis": {
       "content_sha256": "4f878f50b1f648c299d2ae00afc912e56176fd86c64039cd9fbbe3fd5196b7d7",
-      "fetched_at": "2026-12-07T11:51:26Z",
+      "fetched_at": "2026-12-08T13:30:24Z",
       "note": "",
       "status": "done",
       "text_chars": 163278,
       "url": "https://www.axis.bank.in/important-links/credit-card/important-announcement-on-credit-card"
     },
     "__watch__hdfc": {
-      "content_sha256": "c74f8ecd68cd63bc3bd98d9162aba757abe4ff4a0b716edea92fc147bbd3ebcd",
-      "fetched_at": "2026-12-07T11:51:27Z",
+      "content_sha256": "4be227b9c358f2808ec955009bc1542594921411b1112a3abd97ab29e8957da8",
+      "fetched_at": "2026-12-08T13:30:25Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-07T11:53:10Z",
+      "fetched_at": "2026-12-08T13:34:18Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-07T11:52:16Z",
+      "fetched_at": "2026-12-08T13:30:52Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,7 +43,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-07T11:52:32Z",
+      "fetched_at": "2026-12-08T13:31:10Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,7 +51,7 @@
     },
     "__watch__indusind": {
       "content_sha256": "cd617c88f0b2345147a6d6fb65c54294f48277bcdfbec9305e6cd23ecfb086f3",
-      "fetched_at": "2026-12-07T11:52:46Z",
+      "fetched_at": "2026-12-08T13:31:26Z",
       "note": "",
       "status": "done",
       "text_chars": 61792,
@@ -59,7 +59,7 @@
     },
     "__watch__kotak": {
       "content_sha256": "11f24519e89528aab395484abde0c98d77117ad9b75d67fbe0704dcd39e02f2a",
-      "fetched_at": "2026-12-07T11:53:00Z",
+      "fetched_at": "2026-12-08T13:34:05Z",
       "note": "",
       "status": "done",
       "text_chars": 134489,
@@ -67,7 +67,7 @@
     },
     "__watch__rbl": {
       "content_sha256": "1433d96e8d890276907c7e24ce3a7acb3f6d49c99aa3809177f647f1d27ea8d1",
-      "fetched_at": "2026-12-07T11:53:07Z",
+      "fetched_at": "2026-12-08T13:34:15Z",
       "note": "",
       "status": "done",
       "text_chars": 108216,
@@ -75,18 +75,17 @@
     },
     "__watch__sbi": {
       "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
-      "fetched_at": "2026-12-07T11:52:09Z",
+      "fetched_at": "2026-12-08T13:30:47Z",
       "note": "",
       "status": "done",
       "text_chars": 136929,
       "url": "https://www.sbicard.com/en/customer-notices.page"
     },
     "__watch__yes": {
-      "content_sha256": "52197399fc3af62193696acea2eb02ea48373e6341930f71e021111345fa7829",
-      "fetched_at": "2026-12-07T11:52:48Z",
-      "note": "",
-      "status": "done",
-      "text_chars": 90000,
+      "content_sha256": null,
+      "fetched_at": "2026-12-08T13:33:45Z",
+      "note": "TimeoutError: The read operation timed out",
+      "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
     },
     "amex_centurion": {
