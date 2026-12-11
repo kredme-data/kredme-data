@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "3b08b09fbd845b9e7b6e0211e95505d7a224b24f22f933d04ec7118e47151a1b",
-      "fetched_at": "2026-12-10T17:05:46Z",
+      "fetched_at": "2026-12-11T18:31:36Z",
       "note": "",
       "status": "done",
       "text_chars": 97718,
@@ -11,15 +11,15 @@
     },
     "__watch__axis": {
       "content_sha256": "4f878f50b1f648c299d2ae00afc912e56176fd86c64039cd9fbbe3fd5196b7d7",
-      "fetched_at": "2026-12-10T17:02:22Z",
+      "fetched_at": "2026-12-11T18:28:04Z",
       "note": "",
       "status": "done",
       "text_chars": 163278,
       "url": "https://www.axis.bank.in/important-links/credit-card/important-announcement-on-credit-card"
     },
     "__watch__hdfc": {
-      "content_sha256": "4be227b9c358f2808ec955009bc1542594921411b1112a3abd97ab29e8957da8",
-      "fetched_at": "2026-12-10T17:02:22Z",
+      "content_sha256": "330953fd892a67df6b58b18e31279bb453b6fda336e492cc7ddf63747915a8c3",
+      "fetched_at": "2026-12-11T18:28:05Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-10T17:06:03Z",
+      "fetched_at": "2026-12-11T18:31:55Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-10T17:02:47Z",
+      "fetched_at": "2026-12-11T18:28:33Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,39 +43,39 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-10T17:03:04Z",
+      "fetched_at": "2026-12-11T18:28:48Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
       "url": "https://www.idfcfirst.bank.in/credit-card/mitc"
     },
     "__watch__indusind": {
-      "content_sha256": "856cb897c057a4ecd908323d813dc60842e940cb3ccca30e1e539c32b5e801c7",
-      "fetched_at": "2026-12-10T17:03:18Z",
+      "content_sha256": "21349c171a6505360e37af21bc57d8bf0a3cb09390354a08ecd70a787d36102f",
+      "fetched_at": "2026-12-11T18:29:02Z",
       "note": "",
       "status": "done",
-      "text_chars": 61730,
+      "text_chars": 61751,
       "url": "https://www.indusind.bank.in/in/personal/cards/credit-card.html"
     },
     "__watch__kotak": {
       "content_sha256": "a894e306a75d5bc30e9085102977260e6131aeb3d43137abcce574e4ba41d717",
-      "fetched_at": "2026-12-10T17:05:51Z",
+      "fetched_at": "2026-12-11T18:31:43Z",
       "note": "",
       "status": "done",
       "text_chars": 134569,
       "url": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html"
     },
     "__watch__rbl": {
-      "content_sha256": "1433d96e8d890276907c7e24ce3a7acb3f6d49c99aa3809177f647f1d27ea8d1",
-      "fetched_at": "2026-12-10T17:06:02Z",
+      "content_sha256": "2671237dda6f618932c642deaeae9ac7d9b5564878c1caaf6dc947dc1b2cf707",
+      "fetched_at": "2026-12-11T18:31:52Z",
       "note": "",
       "status": "done",
-      "text_chars": 108216,
+      "text_chars": 108500,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
       "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
-      "fetched_at": "2026-12-10T17:02:43Z",
+      "fetched_at": "2026-12-11T18:28:28Z",
       "note": "",
       "status": "done",
       "text_chars": 136929,
@@ -83,7 +83,7 @@
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-10T17:05:36Z",
+      "fetched_at": "2026-12-11T18:31:20Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
