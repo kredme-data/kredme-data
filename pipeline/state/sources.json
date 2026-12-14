@@ -3,23 +3,23 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "3b08b09fbd845b9e7b6e0211e95505d7a224b24f22f933d04ec7118e47151a1b",
-      "fetched_at": "2026-12-13T16:23:41Z",
+      "fetched_at": "2026-12-14T17:50:13Z",
       "note": "",
       "status": "done",
       "text_chars": 97718,
       "url": "https://www.au.bank.in/notice-board"
     },
     "__watch__axis": {
-      "content_sha256": "4f878f50b1f648c299d2ae00afc912e56176fd86c64039cd9fbbe3fd5196b7d7",
-      "fetched_at": "2026-12-13T16:20:12Z",
+      "content_sha256": "3b37cdd3c2b3df363015f6916e2ab5370faea4010b3240aaaef9a25e7b4ef1b5",
+      "fetched_at": "2026-12-14T17:46:43Z",
       "note": "",
       "status": "done",
-      "text_chars": 163278,
+      "text_chars": 163341,
       "url": "https://www.axis.bank.in/important-links/credit-card/important-announcement-on-credit-card"
     },
     "__watch__hdfc": {
-      "content_sha256": "330953fd892a67df6b58b18e31279bb453b6fda336e492cc7ddf63747915a8c3",
-      "fetched_at": "2026-12-13T16:20:12Z",
+      "content_sha256": "d38c555a68f97e6dfc76186e37b96bb7da36b9439f4f317e7d190edeba53bb8e",
+      "fetched_at": "2026-12-14T17:46:43Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-13T16:23:55Z",
+      "fetched_at": "2026-12-14T17:50:31Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-13T16:20:41Z",
+      "fetched_at": "2026-12-14T17:47:11Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,7 +43,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-13T16:20:58Z",
+      "fetched_at": "2026-12-14T17:47:28Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,23 +51,23 @@
     },
     "__watch__indusind": {
       "content_sha256": "21349c171a6505360e37af21bc57d8bf0a3cb09390354a08ecd70a787d36102f",
-      "fetched_at": "2026-12-13T16:21:11Z",
+      "fetched_at": "2026-12-14T17:47:44Z",
       "note": "",
       "status": "done",
       "text_chars": 61751,
       "url": "https://www.indusind.bank.in/in/personal/cards/credit-card.html"
     },
     "__watch__kotak": {
-      "content_sha256": "a894e306a75d5bc30e9085102977260e6131aeb3d43137abcce574e4ba41d717",
-      "fetched_at": "2026-12-13T16:23:46Z",
+      "content_sha256": "bda31180c12aabb88cd34992f01275efcd869e399d9f7a75e5a934e04fe20abf",
+      "fetched_at": "2026-12-14T17:50:19Z",
       "note": "",
       "status": "done",
-      "text_chars": 134569,
+      "text_chars": 134952,
       "url": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html"
     },
     "__watch__rbl": {
       "content_sha256": "2671237dda6f618932c642deaeae9ac7d9b5564878c1caaf6dc947dc1b2cf707",
-      "fetched_at": "2026-12-13T16:23:52Z",
+      "fetched_at": "2026-12-14T17:50:28Z",
       "note": "",
       "status": "done",
       "text_chars": 108500,
@@ -75,7 +75,7 @@
     },
     "__watch__sbi": {
       "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
-      "fetched_at": "2026-12-13T16:20:35Z",
+      "fetched_at": "2026-12-14T17:47:05Z",
       "note": "",
       "status": "done",
       "text_chars": 136929,
@@ -83,7 +83,7 @@
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-13T16:23:30Z",
+      "fetched_at": "2026-12-14T17:50:03Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
