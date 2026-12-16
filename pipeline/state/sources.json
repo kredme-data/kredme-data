@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "3b08b09fbd845b9e7b6e0211e95505d7a224b24f22f933d04ec7118e47151a1b",
-      "fetched_at": "2026-12-15T22:01:49Z",
+      "fetched_at": "2026-12-16T13:41:15Z",
       "note": "",
       "status": "done",
       "text_chars": 97718,
@@ -11,15 +11,15 @@
     },
     "__watch__axis": {
       "content_sha256": "3b37cdd3c2b3df363015f6916e2ab5370faea4010b3240aaaef9a25e7b4ef1b5",
-      "fetched_at": "2026-12-15T21:56:21Z",
+      "fetched_at": "2026-12-16T13:37:53Z",
       "note": "",
       "status": "done",
       "text_chars": 163341,
       "url": "https://www.axis.bank.in/important-links/credit-card/important-announcement-on-credit-card"
     },
     "__watch__hdfc": {
-      "content_sha256": "d38c555a68f97e6dfc76186e37b96bb7da36b9439f4f317e7d190edeba53bb8e",
-      "fetched_at": "2026-12-15T21:56:21Z",
+      "content_sha256": "1f17483b436dba005a895555b69165f604de724dca4919feb32ddea64050c3ae",
+      "fetched_at": "2026-12-16T13:37:53Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-15T22:02:04Z",
+      "fetched_at": "2026-12-16T13:41:30Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-15T21:58:47Z",
+      "fetched_at": "2026-12-16T13:38:16Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,23 +43,23 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-15T21:59:04Z",
+      "fetched_at": "2026-12-16T13:38:34Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
       "url": "https://www.idfcfirst.bank.in/credit-card/mitc"
     },
     "__watch__indusind": {
-      "content_sha256": "21349c171a6505360e37af21bc57d8bf0a3cb09390354a08ecd70a787d36102f",
-      "fetched_at": "2026-12-15T21:59:21Z",
+      "content_sha256": "e164c12ebc510f19569b49dd4063e7886ad5336c5152d9774c7824339b001f47",
+      "fetched_at": "2026-12-16T13:38:48Z",
       "note": "",
       "status": "done",
-      "text_chars": 61751,
+      "text_chars": 61813,
       "url": "https://www.indusind.bank.in/in/personal/cards/credit-card.html"
     },
     "__watch__kotak": {
       "content_sha256": "bda31180c12aabb88cd34992f01275efcd869e399d9f7a75e5a934e04fe20abf",
-      "fetched_at": "2026-12-15T22:01:56Z",
+      "fetched_at": "2026-12-16T13:41:20Z",
       "note": "",
       "status": "done",
       "text_chars": 134952,
@@ -67,22 +67,23 @@
     },
     "__watch__rbl": {
       "content_sha256": "2671237dda6f618932c642deaeae9ac7d9b5564878c1caaf6dc947dc1b2cf707",
-      "fetched_at": "2026-12-15T22:02:02Z",
+      "fetched_at": "2026-12-16T13:41:27Z",
       "note": "",
       "status": "done",
       "text_chars": 108500,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
-      "content_sha256": null,
-      "fetched_at": "2026-12-15T21:58:40Z",
-      "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-      "status": "fetch_failed",
+      "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
+      "fetched_at": "2026-12-16T13:38:11Z",
+      "note": "",
+      "status": "done",
+      "text_chars": 136929,
       "url": "https://www.sbicard.com/en/customer-notices.page"
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-15T22:01:39Z",
+      "fetched_at": "2026-12-16T13:41:06Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
