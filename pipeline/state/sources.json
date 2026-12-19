@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "fbee7a4d29d311eef702f74222055eaeeab5fb1f042d086b3976782949f64285",
-      "fetched_at": "2026-12-18T08:38:08Z",
+      "fetched_at": "2026-12-19T08:18:14Z",
       "note": "",
       "status": "done",
       "text_chars": 97721,
@@ -11,7 +11,7 @@
     },
     "__watch__axis": {
       "content_sha256": "0c7c14968d2e946770f85b20d5b25cc484c32dfd943c9a2f8732d31aa2c24418",
-      "fetched_at": "2026-12-18T08:34:39Z",
+      "fetched_at": "2026-12-19T08:14:51Z",
       "note": "",
       "status": "done",
       "text_chars": 163401,
@@ -19,7 +19,7 @@
     },
     "__watch__hdfc": {
       "content_sha256": "1f17483b436dba005a895555b69165f604de724dca4919feb32ddea64050c3ae",
-      "fetched_at": "2026-12-18T08:34:40Z",
+      "fetched_at": "2026-12-19T08:14:52Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-18T08:38:23Z",
+      "fetched_at": "2026-12-19T08:18:32Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-18T08:35:05Z",
+      "fetched_at": "2026-12-19T08:15:19Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,7 +43,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-18T08:35:22Z",
+      "fetched_at": "2026-12-19T08:15:35Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,7 +51,7 @@
     },
     "__watch__indusind": {
       "content_sha256": "300bc63b72091c408ca2f84aec976d484aff3ed016ef9ee02ab8427ea508eb36",
-      "fetched_at": "2026-12-18T08:35:39Z",
+      "fetched_at": "2026-12-19T08:15:49Z",
       "note": "",
       "status": "done",
       "text_chars": 61813,
@@ -59,23 +59,23 @@
     },
     "__watch__kotak": {
       "content_sha256": "0977341b21a86c044b2a06dc71e11e4f2ad29f93099f6c237ee97b57892392d7",
-      "fetched_at": "2026-12-18T08:38:14Z",
+      "fetched_at": "2026-12-19T08:18:19Z",
       "note": "",
       "status": "done",
       "text_chars": 135094,
       "url": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html"
     },
     "__watch__rbl": {
-      "content_sha256": "2671237dda6f618932c642deaeae9ac7d9b5564878c1caaf6dc947dc1b2cf707",
-      "fetched_at": "2026-12-18T08:38:21Z",
+      "content_sha256": "45032fe946e82f1c14a19735bb84cb2139583a897e880ff0ab7d336a5540904b",
+      "fetched_at": "2026-12-19T08:18:29Z",
       "note": "",
       "status": "done",
-      "text_chars": 108500,
+      "text_chars": 108665,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
       "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
-      "fetched_at": "2026-12-18T08:35:01Z",
+      "fetched_at": "2026-12-19T08:15:14Z",
       "note": "",
       "status": "done",
       "text_chars": 136929,
@@ -83,7 +83,7 @@
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-18T08:37:57Z",
+      "fetched_at": "2026-12-19T08:18:08Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
