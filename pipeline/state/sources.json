@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "fbee7a4d29d311eef702f74222055eaeeab5fb1f042d086b3976782949f64285",
-      "fetched_at": "2026-12-20T08:34:28Z",
+      "fetched_at": "2026-12-21T09:22:54Z",
       "note": "",
       "status": "done",
       "text_chars": 97721,
@@ -11,7 +11,7 @@
     },
     "__watch__axis": {
       "content_sha256": "0c7c14968d2e946770f85b20d5b25cc484c32dfd943c9a2f8732d31aa2c24418",
-      "fetched_at": "2026-12-20T08:31:08Z",
+      "fetched_at": "2026-12-21T09:19:23Z",
       "note": "",
       "status": "done",
       "text_chars": 163401,
@@ -19,7 +19,7 @@
     },
     "__watch__hdfc": {
       "content_sha256": "1f17483b436dba005a895555b69165f604de724dca4919feb32ddea64050c3ae",
-      "fetched_at": "2026-12-20T08:31:08Z",
+      "fetched_at": "2026-12-21T09:19:24Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-20T08:34:44Z",
+      "fetched_at": "2026-12-21T09:23:12Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-20T08:31:32Z",
+      "fetched_at": "2026-12-21T09:19:50Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,7 +43,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-20T08:31:48Z",
+      "fetched_at": "2026-12-21T09:20:06Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,23 +51,23 @@
     },
     "__watch__indusind": {
       "content_sha256": "300bc63b72091c408ca2f84aec976d484aff3ed016ef9ee02ab8427ea508eb36",
-      "fetched_at": "2026-12-20T08:32:02Z",
+      "fetched_at": "2026-12-21T09:20:22Z",
       "note": "",
       "status": "done",
       "text_chars": 61813,
       "url": "https://www.indusind.bank.in/in/personal/cards/credit-card.html"
     },
     "__watch__kotak": {
-      "content_sha256": "0977341b21a86c044b2a06dc71e11e4f2ad29f93099f6c237ee97b57892392d7",
-      "fetched_at": "2026-12-20T08:34:34Z",
+      "content_sha256": "263e6e72e763f94baf65cfc6eb2d1fe1a4d84d4dcf8e111b619c5400f2285b43",
+      "fetched_at": "2026-12-21T09:23:00Z",
       "note": "",
       "status": "done",
-      "text_chars": 135094,
+      "text_chars": 135070,
       "url": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html"
     },
     "__watch__rbl": {
       "content_sha256": "45032fe946e82f1c14a19735bb84cb2139583a897e880ff0ab7d336a5540904b",
-      "fetched_at": "2026-12-20T08:34:41Z",
+      "fetched_at": "2026-12-21T09:23:09Z",
       "note": "",
       "status": "done",
       "text_chars": 108665,
@@ -75,7 +75,7 @@
     },
     "__watch__sbi": {
       "content_sha256": "3257b933c2a197b7b0ee7bd76522c4e1f1a682c4c7e5cc2cd51a45ff9a6c2150",
-      "fetched_at": "2026-12-20T08:31:25Z",
+      "fetched_at": "2026-12-21T09:19:43Z",
       "note": "",
       "status": "done",
       "text_chars": 136929,
@@ -83,7 +83,7 @@
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-20T08:34:20Z",
+      "fetched_at": "2026-12-21T09:22:41Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
