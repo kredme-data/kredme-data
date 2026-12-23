@@ -3,7 +3,7 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "fbee7a4d29d311eef702f74222055eaeeab5fb1f042d086b3976782949f64285",
-      "fetched_at": "2026-12-22T09:23:58Z",
+      "fetched_at": "2026-12-23T09:02:53Z",
       "note": "",
       "status": "done",
       "text_chars": 97721,
@@ -11,7 +11,7 @@
     },
     "__watch__axis": {
       "content_sha256": "d84c07c499559d90b1b573ae6bf8e98f1d2b3b2e2ae17026b28aaa532ad70c03",
-      "fetched_at": "2026-12-22T09:18:30Z",
+      "fetched_at": "2026-12-23T08:57:28Z",
       "note": "",
       "status": "done",
       "text_chars": 163401,
@@ -19,7 +19,7 @@
     },
     "__watch__hdfc": {
       "content_sha256": "ebb853d5da3838594b353cbfb5e4909d9a1023f24d9039a2d8bca76c0e0d2023",
-      "fetched_at": "2026-12-22T09:18:31Z",
+      "fetched_at": "2026-12-23T08:57:28Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-22T09:24:12Z",
+      "fetched_at": "2026-12-23T09:03:07Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,15 +35,15 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-22T09:20:56Z",
+      "fetched_at": "2026-12-23T08:59:54Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
       "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges"
     },
     "__watch__idfc": {
-      "content_sha256": "d87907825b25b22cd45f891c07dd4a7aab1d80c7b6a96d981aa6fa257b3be900",
-      "fetched_at": "2026-12-22T09:21:13Z",
+      "content_sha256": "5fa11068c1b8ca4637aff1ae69576572d8f7686e245e43285d9f1e5fd967011d",
+      "fetched_at": "2026-12-23T09:00:12Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,7 +51,7 @@
     },
     "__watch__indusind": {
       "content_sha256": "300bc63b72091c408ca2f84aec976d484aff3ed016ef9ee02ab8427ea508eb36",
-      "fetched_at": "2026-12-22T09:21:30Z",
+      "fetched_at": "2026-12-23T09:00:28Z",
       "note": "",
       "status": "done",
       "text_chars": 61813,
@@ -59,7 +59,7 @@
     },
     "__watch__kotak": {
       "content_sha256": "263e6e72e763f94baf65cfc6eb2d1fe1a4d84d4dcf8e111b619c5400f2285b43",
-      "fetched_at": "2026-12-22T09:24:04Z",
+      "fetched_at": "2026-12-23T09:02:58Z",
       "note": "",
       "status": "done",
       "text_chars": 135070,
@@ -67,7 +67,7 @@
     },
     "__watch__rbl": {
       "content_sha256": "45032fe946e82f1c14a19735bb84cb2139583a897e880ff0ab7d336a5540904b",
-      "fetched_at": "2026-12-22T09:24:10Z",
+      "fetched_at": "2026-12-23T09:03:04Z",
       "note": "",
       "status": "done",
       "text_chars": 108665,
@@ -75,14 +75,14 @@
     },
     "__watch__sbi": {
       "content_sha256": null,
-      "fetched_at": "2026-12-22T09:20:50Z",
+      "fetched_at": "2026-12-23T08:59:48Z",
       "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "status": "fetch_failed",
       "url": "https://www.sbicard.com/en/customer-notices.page"
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-22T09:23:48Z",
+      "fetched_at": "2026-12-23T09:02:47Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
