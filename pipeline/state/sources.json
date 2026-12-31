@@ -3,15 +3,15 @@
   "sources": {
     "__watch__au": {
       "content_sha256": "33e7ff5b33ffba34d5bced0191ffe69608a891de011fed79687235ea8fdf560a",
-      "fetched_at": "2026-12-30T09:43:18Z",
+      "fetched_at": "2026-12-31T09:43:56Z",
       "note": "",
       "status": "done",
       "text_chars": 97721,
       "url": "https://www.au.bank.in/notice-board"
     },
     "__watch__axis": {
-      "content_sha256": "6a4547d47e9366f851a589f286eeae89f960d7f3fad9ed69759442c108c30642",
-      "fetched_at": "2026-12-30T09:39:58Z",
+      "content_sha256": "3bf796ba463671139f9a65b5ddd62e4617f9b2ad7a70a815bce4e7bff5cb639e",
+      "fetched_at": "2026-12-31T09:40:30Z",
       "note": "",
       "status": "done",
       "text_chars": 163410,
@@ -19,7 +19,7 @@
     },
     "__watch__hdfc": {
       "content_sha256": "ebb853d5da3838594b353cbfb5e4909d9a1023f24d9039a2d8bca76c0e0d2023",
-      "fetched_at": "2026-12-30T09:40:01Z",
+      "fetched_at": "2026-12-31T09:40:30Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -27,7 +27,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2026-12-30T09:43:35Z",
+      "fetched_at": "2026-12-31T09:44:08Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -35,7 +35,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2026-12-30T09:40:24Z",
+      "fetched_at": "2026-12-31T09:41:00Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -43,7 +43,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "5fa11068c1b8ca4637aff1ae69576572d8f7686e245e43285d9f1e5fd967011d",
-      "fetched_at": "2026-12-30T09:40:40Z",
+      "fetched_at": "2026-12-31T09:41:15Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -51,7 +51,7 @@
     },
     "__watch__indusind": {
       "content_sha256": "300bc63b72091c408ca2f84aec976d484aff3ed016ef9ee02ab8427ea508eb36",
-      "fetched_at": "2026-12-30T09:40:53Z",
+      "fetched_at": "2026-12-31T09:41:29Z",
       "note": "",
       "status": "done",
       "text_chars": 61813,
@@ -59,23 +59,23 @@
     },
     "__watch__kotak": {
       "content_sha256": "2193c2242d1176ece528f75f2ace8dd732fef23be059eeeff14cb4c4f1653125",
-      "fetched_at": "2026-12-30T09:43:23Z",
+      "fetched_at": "2026-12-31T09:44:00Z",
       "note": "",
       "status": "done",
       "text_chars": 135072,
       "url": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html"
     },
     "__watch__rbl": {
-      "content_sha256": "45032fe946e82f1c14a19735bb84cb2139583a897e880ff0ab7d336a5540904b",
-      "fetched_at": "2026-12-30T09:43:33Z",
+      "content_sha256": "558a33cf057d8a94f19cd3ea9e220cced4c13bbeab7c6812ff765be07d620940",
+      "fetched_at": "2026-12-31T09:44:06Z",
       "note": "",
       "status": "done",
-      "text_chars": 108665,
+      "text_chars": 108689,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
       "content_sha256": "37088a41ae04751e0982bd0fe2e72fbcf78f31e7624ecd95a745889b7fe407d0",
-      "fetched_at": "2026-12-30T09:40:20Z",
+      "fetched_at": "2026-12-31T09:40:55Z",
       "note": "",
       "status": "done",
       "text_chars": 137485,
@@ -83,7 +83,7 @@
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2026-12-30T09:43:12Z",
+      "fetched_at": "2026-12-31T09:43:47Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
