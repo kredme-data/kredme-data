@@ -3,22 +3,22 @@
   "sources": {
     "__watch__au": {
       "content_sha256": null,
-      "fetched_at": "2027-01-01T10:04:07Z",
+      "fetched_at": "2027-01-02T09:29:21Z",
       "note": "HTTP 403",
       "status": "fetch_failed",
       "url": "https://www.au.bank.in/notice-board"
     },
     "__watch__axis": {
-      "content_sha256": "ea003051a7c0a0a311714b0deb63fa016d838f7f074ace182d212d2ed7122db0",
-      "fetched_at": "2027-01-01T09:58:48Z",
+      "content_sha256": "4141000795fd3d62d6ad4e2dffb518d5abb1d0277b3b0a2b3538ea0d623a53c0",
+      "fetched_at": "2027-01-02T09:26:09Z",
       "note": "",
       "status": "done",
-      "text_chars": 163354,
+      "text_chars": 163397,
       "url": "https://www.axis.bank.in/important-links/credit-card/important-announcement-on-credit-card"
     },
     "__watch__hdfc": {
       "content_sha256": "ebb853d5da3838594b353cbfb5e4909d9a1023f24d9039a2d8bca76c0e0d2023",
-      "fetched_at": "2027-01-01T09:58:48Z",
+      "fetched_at": "2027-01-02T09:26:10Z",
       "note": "",
       "status": "done",
       "text_chars": 90000,
@@ -26,7 +26,7 @@
     },
     "__watch__hsbc": {
       "content_sha256": "719201ce65e929377ee17ed7a83b7ae2b427ed46d81796484cbe9b7c35642fa1",
-      "fetched_at": "2027-01-01T10:04:21Z",
+      "fetched_at": "2027-01-02T09:29:35Z",
       "note": "",
       "status": "done",
       "text_chars": 4628,
@@ -34,7 +34,7 @@
     },
     "__watch__icici": {
       "content_sha256": "9be3cb06040db5f9a8434741f4a44e73f4637fa9dd321c5e2306bcfbf09e4443",
-      "fetched_at": "2027-01-01T10:01:15Z",
+      "fetched_at": "2027-01-02T09:26:34Z",
       "note": "",
       "status": "done",
       "text_chars": 113533,
@@ -42,7 +42,7 @@
     },
     "__watch__idfc": {
       "content_sha256": "5fa11068c1b8ca4637aff1ae69576572d8f7686e245e43285d9f1e5fd967011d",
-      "fetched_at": "2027-01-01T10:01:32Z",
+      "fetched_at": "2027-01-02T09:26:49Z",
       "note": "",
       "status": "done",
       "text_chars": 245675,
@@ -50,7 +50,7 @@
     },
     "__watch__indusind": {
       "content_sha256": "5a65837d0b3f4de811346e3953b465452f5a504f7d69c41f381fdc5cfd9ed9f0",
-      "fetched_at": "2027-01-01T10:01:49Z",
+      "fetched_at": "2027-01-02T09:27:03Z",
       "note": "",
       "status": "done",
       "text_chars": 61813,
@@ -58,7 +58,7 @@
     },
     "__watch__kotak": {
       "content_sha256": "22d4b18dfb8f1803e08942ddcb66e3bda03e9bd6420edeadf16318e166bfacf3",
-      "fetched_at": "2027-01-01T10:04:13Z",
+      "fetched_at": "2027-01-02T09:29:26Z",
       "note": "",
       "status": "done",
       "text_chars": 135086,
@@ -66,22 +66,23 @@
     },
     "__watch__rbl": {
       "content_sha256": "9446a0d267b3468e43a98bb8fbbc5e3e61f79244456b3194ca8f5e9197b7b83b",
-      "fetched_at": "2027-01-01T10:04:19Z",
+      "fetched_at": "2027-01-02T09:29:33Z",
       "note": "",
       "status": "done",
       "text_chars": 109093,
       "url": "https://www.rbl.bank.in/service-charges"
     },
     "__watch__sbi": {
-      "content_sha256": null,
-      "fetched_at": "2027-01-01T10:01:08Z",
-      "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-      "status": "fetch_failed",
+      "content_sha256": "af62aaa637bfd08b76a22cb3b065617cf89cdd6f5dad0d7c90ea89599d3dba4c",
+      "fetched_at": "2027-01-02T09:26:28Z",
+      "note": "",
+      "status": "done",
+      "text_chars": 137487,
       "url": "https://www.sbicard.com/en/customer-notices.page"
     },
     "__watch__yes": {
       "content_sha256": null,
-      "fetched_at": "2027-01-01T10:04:07Z",
+      "fetched_at": "2027-01-02T09:29:21Z",
       "note": "TimeoutError: The read operation timed out",
       "status": "fetch_failed",
       "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf"
